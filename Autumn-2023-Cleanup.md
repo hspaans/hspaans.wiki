@@ -1,5 +1,3 @@
-# Autumn 2023 Cleanup
-
 Maintaining repositories is important to keep the relevant otherwise they must be archived.
 
 ## Repository .github
