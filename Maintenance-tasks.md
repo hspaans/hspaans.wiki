@@ -1,6 +1,6 @@
-Maintaining repositories is important to keep the relevant otherwise they must be archived.
+Maintaining repositories is important to keep the relevant otherwise they must be archived. This way it allows to plan and rollout new features.
 
-# Autumn 2023 Cleanup
+# Spring 2023 Cleanup
 
 ## Repository .github
 
@@ -21,13 +21,7 @@ None
 
 - [ ]  Drop Ubuntu 18.04
 
-## Open Items
-
-None
-
 # Autumn 2023 Cleanup
-
-Maintaining repositories is important to keep the relevant otherwise they must be archived.
 
 ## Repository .github
 
@@ -46,7 +40,7 @@ Maintaining repositories is important to keep the relevant otherwise they must b
 
 None
 
-## Open Items
+# Open Items
 
 - [ ]  ``ansible-lint`` should be installed for the Ansible Language Server to work correctly
 - [ ]  integrate action [Dependancy Review](https://github.com/marketplace/actions/dependency-review) into workflows
